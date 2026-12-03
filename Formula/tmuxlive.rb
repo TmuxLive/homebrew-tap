@@ -2,7 +2,7 @@
 class Tmuxlive < Formula
   desc "Cliente TmuxLive: gerencie sessões tmux remotas (TUI e CLI)"
   homepage "https://github.com/TmuxLive/tmuxlive"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   base = "https://github.com/TmuxLive/tmuxlive/releases/download/v#{version}"
@@ -10,22 +10,22 @@ class Tmuxlive < Formula
   on_macos do
     on_arm do
       url "#{base}/tmuxlive-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "6d209fe02fd327b28559ab24914d74209eb7720ca78eff718b1d29929401d868"
+      sha256 "8bf6fd3e8369b4b0b37a51f8f3ef97fc7a8070357497473faba990ca01414795"
     end
     on_intel do
       url "#{base}/tmuxlive-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "ad11861a1195da07d1d49524d293be17b172a22be106bf9ca7e7474535c3e92f"
+      sha256 "9d982989ea2a73af9c339e683dc568672078a8052a397c2d4ff6a8b11ba47fdd"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/tmuxlive-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "59ba3646218eeadcf9b40268b0a4935ca7cebed9d90fbe8d64bc265d35fe788e"
+      sha256 "ea91fe01931949b9d7783a2b2682d24762c05e170cddc6afe49dc9b2458b58bb"
     end
     on_intel do
       url "#{base}/tmuxlive-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9740490e999846fa44c469726e6c0ea57b8f0e1b142f208b7aee54222271b974"
+      sha256 "d3e520070272ac704891af2ed017ff2955f120dcfd7e291b0a04d07458dc9d87"
     end
   end
 
