@@ -1,8 +1,8 @@
 # Gerado pelo workflow de release do TmuxLive/tmuxlive. Não edite à mão.
 class Tmuxlive < Formula
-  desc "Cliente TmuxLive: gerencie sessões tmux remotas (TUI e CLI)"
+  desc "TmuxLive: as sessões tmux das suas VPS numa janela"
   homepage "https://github.com/TmuxLive/tmuxlive"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   base = "https://github.com/TmuxLive/tmuxlive/releases/download/v#{version}"
@@ -10,27 +10,28 @@ class Tmuxlive < Formula
   on_macos do
     on_arm do
       url "#{base}/tmuxlive-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "8bf6fd3e8369b4b0b37a51f8f3ef97fc7a8070357497473faba990ca01414795"
+      sha256 "2ad02964b68e11bc4168ab5d409d5ed66c17d4752dffc53ab639ff91f6b4613c"
     end
     on_intel do
       url "#{base}/tmuxlive-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "9d982989ea2a73af9c339e683dc568672078a8052a397c2d4ff6a8b11ba47fdd"
+      sha256 "0c2d34dad8ae4e73f4dc2f6a58a32871bdac4ac8ed9384072c3cd69b27f0c334"
     end
   end
 
   on_linux do
     on_arm do
-      url "#{base}/tmuxlive-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ea91fe01931949b9d7783a2b2682d24762c05e170cddc6afe49dc9b2458b58bb"
+      url "#{base}/tmuxlive-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f90c5b2a6b688c1b0ab080572f8be13187fb19778d3951edba02616e6ff056e0"
     end
     on_intel do
-      url "#{base}/tmuxlive-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d3e520070272ac704891af2ed017ff2955f120dcfd7e291b0a04d07458dc9d87"
+      url "#{base}/tmuxlive-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3ae50ef6198039d68040e7b5f62c44472990635d257c8aa7e678a2bf29c43b7a"
     end
   end
 
   def install
     bin.install "tmuxlive"
+    share.install "share/applications", "share/icons" if File.directory?("share")
   end
 
   test do
