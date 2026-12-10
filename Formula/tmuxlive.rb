@@ -2,7 +2,7 @@
 class Tmuxlive < Formula
   desc "TmuxLive: the tmux sessions of your VPSes in one window"
   homepage "https://github.com/TmuxLive/tmuxlive"
-  version "0.5.16"
+  version "0.5.17"
   license "MIT"
 
   base = "https://github.com/TmuxLive/tmuxlive/releases/download/v#{version}"
@@ -10,22 +10,22 @@ class Tmuxlive < Formula
   on_macos do
     on_arm do
       url "#{base}/tmuxlive-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "4538fb42370ab7f843db3ac3c0ef5a77a12063c927e10146f7af4fff3d7e1ab2"
+      sha256 "e28786a00781ae3973e8b3d2579056080ca362adc3e9e2b3f842d72858d5ec62"
     end
     on_intel do
       url "#{base}/tmuxlive-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "a2f5940e35bda5694655df8a8bb31e345ce1518e198f8fa40b2084c84639307e"
+      sha256 "dc9cea74961e08c00b29a889ce792b3020e692ff3a6b2c00cc37bb9aa7ab6f47"
     end
   end
 
   on_linux do
     on_arm do
       url "#{base}/tmuxlive-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5a6ecfc20c654d4918ea3a087ad5397323964cd47b319bd0258338435d98656a"
+      sha256 "4c84dd719fd2844c7ee52305abc38106b9d8a743f037dc3b4d96fb41cef6f808"
     end
     on_intel do
       url "#{base}/tmuxlive-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c8c4b4330aa0f0ef80adf4b844ace4985bad9720dd143ba312d75466f37e5371"
+      sha256 "00112d5d0402fc84c743a84d41080c225d61ddc2e88ee273b0e2dd2b6af83b29"
     end
   end
 
